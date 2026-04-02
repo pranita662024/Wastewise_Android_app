@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "974455309607",
+    "project_id": "loginregister-d9eaf",
+    "storage_bucket": "loginregister-d9eaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974455309607:android:d2a4e4b4250f0667b45502",
+        "android_client_info": {
+          "package_name": "com.example.wastewise"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "974455309607-c3s1qtb553bme50j3o19v1265h14f2qs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4qlcrDBoQUm9eDhhpFs-19gmdMBzm-nY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "974455309607-c3s1qtb553bme50j3o19v1265h14f2qs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "974455309607-4bgf9r4huvko49ma9j5s1ing41du55bm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wastewiseAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974455309607:android:d29935023c8d12b6b45502",
+        "android_client_info": {
+          "package_name": "com.example.wastewise_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "974455309607-c3s1qtb553bme50j3o19v1265h14f2qs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4qlcrDBoQUm9eDhhpFs-19gmdMBzm-nY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "974455309607-c3s1qtb553bme50j3o19v1265h14f2qs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "974455309607-4bgf9r4huvko49ma9j5s1ing41du55bm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wastewiseAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974455309607:android:6f18ed69be48a46db45502",
+        "android_client_info": {
+          "package_name": "com.example.wastewise_new"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "974455309607-bd4j61o4bja7ijvtajp65ucjfgi55og3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.wastewise_new",
+            "certificate_hash": "84a5c3b20eea7a59d8d7540d3de720fbcc361c00"
+          }
+        },
+        {
+          "client_id": "974455309607-c3s1qtb553bme50j3o19v1265h14f2qs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4qlcrDBoQUm9eDhhpFs-19gmdMBzm-nY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "974455309607-c3s1qtb553bme50j3o19v1265h14f2qs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "974455309607-4bgf9r4huvko49ma9j5s1ing41du55bm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wastewiseAdmin"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
